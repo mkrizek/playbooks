@@ -7,3 +7,4 @@
     - set_stats:
         data:
           stat1: "data_by_set_stats"
+          stat2: "{{ survey_data }}"
