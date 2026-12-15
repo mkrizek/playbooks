@@ -5,4 +5,5 @@
         msg: "{{ lookup('env', 'DEMO_API_TOKEN') ~ ' : ' ~ survey_data }}"
 
     - set_stats:
-        stat1: "data_by_set_stats"
+        data:
+          stat1: "data_by_set_stats"
