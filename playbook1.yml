@@ -3,3 +3,5 @@
   tasks:
     - debug:
         msg: "{{ stat1 | default('stat1 empty') }}"
+    - debug:
+        msg: "{{ stat2 | default('stat2 empty') }}"
